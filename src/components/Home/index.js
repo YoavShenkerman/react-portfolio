@@ -6,7 +6,7 @@ import { useEffect, useState } from 'react'
 const Home = () => {
   const [letterClass, setLetterClass] = useState('text-animate')
   const nameArray = ['Y', 'o', 'a', 'v']
-  const jobArray = ['C', 'S', ' ', 'S', 't', 'u', 'd', 'e', 'n', 't', '.']
+  const jobArray = 'Software Engineer.'.split('')
 
   useEffect(() => {
     const timer = setTimeout(() => {
@@ -36,7 +36,7 @@ const Home = () => {
             idx={19}
           />
         </h1>
-        <h2>Currently a 2nd-year student at Tel Aviv University</h2>
+        <h2>CS student at Tel Aviv University (AI specialization) · Software Engineer Student at NVIDIA</h2>
         <Link to="/contact" className="flat-button">
           CONTACT ME
         </Link>
